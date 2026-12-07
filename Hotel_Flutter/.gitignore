@@ -1,0 +1,7 @@
+.dart_tool/
+.flutter-plugins*
+build/
+.pub-cache/
+.idea/
+*.iml
+android/local.properties
